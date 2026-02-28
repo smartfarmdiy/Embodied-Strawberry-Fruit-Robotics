@@ -25,18 +25,24 @@ Embodied Reasoning: หมายถึงการที่ AI ไม่ได�
 
 Thinking Checkbox: แสดงให้เห็นว่า AI กำลังใช้กระบวนการ "Chain of Thought" หรือการคิดวิเคราะห์ก่อนจะส่งคำสั่งไปยังหุ่นยนต์
 
-![Screenshot 2026-02-27 214042](https://github.com/user-attachments/assets/63555412-43dc-4025-a07e-172e2fcb35dc)
+![li](https://github.com/user-attachments/assets/0a763d5e-d40b-4a0a-834e-c151a6480639)
+
 
 MOVE CAMERA
 
-![Screenshot 2026-02-27 214549](https://github.com/user-attachments/assets/ae8e9f89-a747-4b9a-8766-a1dd3f8e21ab)
+
+![ki](https://github.com/user-attachments/assets/72e9fb5e-1735-4495-b827-ef4e2a29d3f4)
 
 
 Video Demonstration
 
-![raspberrypi5_67cnqs67cnqs67cn](https://github.com/user-attachments/assets/fb1b159f-3caa-4046-bbb7-38e82d809df5)
+https://www.facebook.com/share/v/1BAoj2Wrdj/
+
 
 การเชื่อมต่อระบบ Embodied Reasoning หรือ AI ขั้นสูงเข้ากับฮาร์ดแวร์อย่าง ESP32, Raspberry Pi 5 และ AI Camera เพื่อสร้างระบบเกษตรอัจฉริยะ
+
+![mv](https://github.com/user-attachments/assets/b86bc5fc-128d-4c15-964e-4fa4d2cdf23b)
+
 
 สามารถแบ่งโครงสร้างการเชื่อมต่อได้เป็น 3 ส่วนหลัก
 
@@ -121,7 +127,8 @@ RX (GPIO 15 - Pin 10),TX (GPIO 17),รับสถานะตอบกลับ
 
 Diagram แสดงการทำงานของระบบที่ใช้ ROS2 (Robot Operating System 2) รันบน Raspberry Pi 5 เพื่อจัดการระบบ Inverse Kinematics ของแขนกล ซึ่งออกแบบมาให้สอดคล้องกับภาพจำลองการทำงานและ Diagram การเชื่อมต่อฮาร์ดแวร์
 
-![ROS-raspberrypi5e_n3a5dsn3a5dsn3a5](https://github.com/user-attachments/assets/5ded8c73-0a2b-400e-a4c9-8afe486e6ce3)
+![70](https://github.com/user-attachments/assets/f49b4d12-7fc3-4843-a490-8f47adf07f41)
+
 
 Diagram นี้จะเน้นให้เห็นถึง Architecture การสื่อสารภายใน (ROS2 Nodes & Topics) ของ Raspberry Pi 5
 
